@@ -27,3 +27,6 @@ Open-source **Model Context Protocol (MCP)** server giving Claude Desktop, Curso
 ---
 
 Built and maintained with help from [Muse](https://muse.ai/join), my personal AI agent — try it via my invite (referral code `1RPZ2J`; redeem in Settings within 48 hours of joining and we both get 1 billion Muse tokens).
+
+## Self-Host All 3 APIs (No Monthly Fees)
+Deploy all 3 FastAPI microservices on your own VPS in 60 seconds: **[Get the 3-in-1 Docker Starter Kit ($29)](https://nickscreativehub.gumroad.com/l/self-hosted-api-suite)**
